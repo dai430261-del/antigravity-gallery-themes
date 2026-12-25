@@ -1,0 +1,62 @@
+{
+  "id": "ship-in-a-storm-dark",
+  "label": "Ship in a Storm",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1F3946",
+    "foreground": "#F8FBFA",
+    "primary": "#7ED6CB",
+    "primaryForeground": "#0C2029",
+    "codeForeground": "#EBF7F5",
+    "sidebar": "#244150",
+    "card": "#244251C2",
+    "homeGlow": "#7CD6CA4D",
+    "border": "#A8DCE03E",
+    "cardBorder": "#F0F8F73A",
+    "link": "#A6E4FA",
+    "success": "#9BEAD0",
+    "warning": "#FCE7BE",
+    "error": "#FFC0BC",
+    "sidebarStrong": "#1B3340",
+    "cardStrong": "#1F3A48DE",
+    "borderStrong": "#BCE6EA58",
+    "cardBorderStrong": "#F5FAF950"
+  },
+  "syntax": {
+    "comment": "#BDD6E2",
+    "punctuation": "#C4D9E3",
+    "property": "#9CE3DC",
+    "deleted": "#FFC0BC",
+    "inserted": "#9BEAD0",
+    "tag": "#7CC7C0",
+    "constant": "#F0B7AE",
+    "number": "#EBB5B0",
+    "string": "#FCE7BE",
+    "attrName": "#96D9C2",
+    "builtin": "#8FD2EB",
+    "operator": "#AECBD9",
+    "variable": "#EAF2F3",
+    "attrValue": "#FCE7BE",
+    "keyword": "#9AD8F7",
+    "function": "#9EE6CC",
+    "className": "#F5E4BE",
+    "regex": "#DFBFA6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ship-in-a-storm/home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ship-in-a-storm/chat.webp",
+      "rendering": "auto",
+      "opacity": 0.64
+    },
+    "chatColumn": {
+      "src": "assets/ship-in-a-storm/chat-spray.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

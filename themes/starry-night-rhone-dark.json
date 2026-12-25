@@ -1,0 +1,62 @@
+{
+  "id": "starry-night-rhone-dark",
+  "label": "Starry Night Over the Rhône",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101B2E",
+    "foreground": "#F4F5F0",
+    "primary": "#E8C66A",
+    "primaryForeground": "#0F192B",
+    "codeForeground": "#E6EDF8",
+    "sidebar": "#13223A",
+    "card": "#13223AB8",
+    "homeGlow": "#4B76B838",
+    "border": "#8EB2E834",
+    "cardBorder": "#F4E4B430",
+    "link": "#9AC6FF",
+    "success": "#96D6B0",
+    "warning": "#F2CF78",
+    "error": "#F29EA8",
+    "sidebarStrong": "#0D182A",
+    "cardStrong": "#0F1C30E0",
+    "borderStrong": "#A4C6F552",
+    "cardBorderStrong": "#F7E9BF48"
+  },
+  "syntax": {
+    "comment": "#A3B6D4",
+    "punctuation": "#AEC0DB",
+    "property": "#9CC8FA",
+    "deleted": "#F29EA8",
+    "inserted": "#96D6B0",
+    "tag": "#8BB8F2",
+    "constant": "#F4D686",
+    "number": "#F0C975",
+    "string": "#EED492",
+    "attrName": "#A6D8BC",
+    "builtin": "#8FD1EA",
+    "operator": "#B3C7E6",
+    "variable": "#EDF1F8",
+    "attrValue": "#EED492",
+    "keyword": "#8DBBF5",
+    "function": "#A0D6B8",
+    "className": "#F7DF9C",
+    "regex": "#E6B69C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/starry-night-rhone/home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/starry-night-rhone/chat.webp",
+      "rendering": "auto",
+      "opacity": 0.62
+    },
+    "chatColumn": {
+      "src": "assets/starry-night-rhone/chat-stars.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

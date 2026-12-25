@@ -1,0 +1,62 @@
+{
+  "id": "the-magpie-light",
+  "label": "The Magpie",
+  "mode": "light",
+  "seeds": {
+    "background": "#EFECE6",
+    "foreground": "#1C2736",
+    "primary": "#3C5D85",
+    "primaryForeground": "#FAF9F6",
+    "codeForeground": "#22354D",
+    "sidebar": "#E3E6EE",
+    "card": "#F9F7F2CC",
+    "homeGlow": "#A8BEE040",
+    "border": "#3B527026",
+    "cardBorder": "#3B52702A",
+    "link": "#295685",
+    "success": "#1E6144",
+    "warning": "#7D4F0F",
+    "error": "#993240",
+    "sidebarStrong": "#D6DCE8",
+    "cardStrong": "#FBF9F5EC",
+    "borderStrong": "#30466348",
+    "cardBorderStrong": "#30466342"
+  },
+  "syntax": {
+    "comment": "#445B73",
+    "punctuation": "#52687E",
+    "property": "#235785",
+    "deleted": "#993240",
+    "inserted": "#1E6144",
+    "tag": "#2B5B87",
+    "constant": "#94354F",
+    "number": "#8F3B52",
+    "string": "#7D4F0F",
+    "attrName": "#216346",
+    "builtin": "#1F5D75",
+    "operator": "#45607A",
+    "variable": "#1E2D40",
+    "attrValue": "#7D4F0F",
+    "keyword": "#255585",
+    "function": "#1D6348",
+    "className": "#5B447E",
+    "regex": "#854558"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/the-magpie/home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/the-magpie/chat.webp",
+      "rendering": "auto",
+      "opacity": 0.62
+    },
+    "chatColumn": {
+      "src": "assets/the-magpie/chat-snow-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

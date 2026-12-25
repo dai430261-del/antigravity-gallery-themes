@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="readingVeil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1829" stop-opacity="0" />
+      <stop offset="6%" stop-color="#0D1829" stop-opacity="0.36" />
+      <stop offset="14%" stop-color="#0D1829" stop-opacity="0.50" />
+      <stop offset="86%" stop-color="#0D1829" stop-opacity="0.50" />
+      <stop offset="94%" stop-color="#0D1829" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#0D1829" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="dustGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7E39E" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#E8C66A" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#E8C66A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="dustCobalt" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DCE9FF" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#8EB2E8" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#8EB2E8" stop-opacity="0" />
+    </radialGradient>
+    <g id="starGlint">
+      <path d="M 0,-5.5 Q 0.4,-0.4 5.5,0 Q 0.4,0.4 0,5.5 Q -0.4,0.4 -5.5,0 Q -0.4,-0.4 0,-5.5 Z" />
+    </g>
+    <style><![CDATA[
+      @keyframes starDriftL {
+        0%   { transform: translate(0px, -40px) scale(0.8); opacity: 0; }
+        15%  { opacity: 0.62; }
+        45%  { transform: translate(7px, 410px) scale(1.1); opacity: 0.78; }
+        76%  { transform: translate(-5px, 760px) scale(0.85); opacity: 0.50; }
+        90%  { opacity: 0.28; }
+        100% { transform: translate(4px, 1040px) scale(0.75); opacity: 0; }
+      }
+      @keyframes starDriftR {
+        0%   { transform: translate(0px, -40px) scale(0.8); opacity: 0; }
+        15%  { opacity: 0.60; }
+        48%  { transform: translate(-7px, 440px) scale(1.08); opacity: 0.76; }
+        78%  { transform: translate(6px, 780px) scale(0.85); opacity: 0.48; }
+        90%  { opacity: 0.26; }
+        100% { transform: translate(-4px, 1040px) scale(0.75); opacity: 0; }
+      }
+      @keyframes dustFloat {
+        0%   { transform: translate(0px, -30px) scale(0.9); opacity: 0; }
+        18%  { opacity: 0.50; }
+        52%  { transform: translate(5px, 510px) scale(1.15); opacity: 0.72; }
+        84%  { opacity: 0.36; }
+        100% { transform: translate(-4px, 1030px) scale(0.88); opacity: 0; }
+      }
+      .st-l1 { animation: starDriftL 26s linear -4s infinite; }
+      .st-l2 { animation: starDriftL 34s linear -17s infinite; }
+      .st-l3 { animation: starDriftL 29s linear -23s infinite; }
+      .dm-l1 { animation: dustFloat 22s linear -2s infinite; }
+      .dm-l2 { animation: dustFloat 31s linear -11s infinite; }
+      .dm-l3 { animation: dustFloat 25s linear -19s infinite; }
+      .dm-l4 { animation: dustFloat 37s linear -28s infinite; }
+      .dm-l5 { animation: dustFloat 24s linear -7s infinite; }
+
+      .st-r1 { animation: starDriftR 28s linear -6s infinite; }
+      .st-r2 { animation: starDriftR 36s linear -19s infinite; }
+      .st-r3 { animation: starDriftR 23s linear -13s infinite; }
+      .dm-r1 { animation: dustFloat 23s linear -5s infinite; }
+      .dm-r2 { animation: dustFloat 33s linear -14s infinite; }
+      .dm-r3 { animation: dustFloat 27s linear -21s infinite; }
+      .dm-r4 { animation: dustFloat 38s linear -30s infinite; }
+      .dm-r5 { animation: dustFloat 22s linear -9s infinite; }
+
+      .static-glint { opacity: 0; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .st-l1, .st-l2, .st-l3,
+        .dm-l1, .dm-l2, .dm-l3, .dm-l4, .dm-l5,
+        .st-r1, .st-r2, .st-r3,
+        .dm-r1, .dm-r2, .dm-r3, .dm-r4, .dm-r5 {
+          animation: none !important;
+          opacity: 0 !important;
+        }
+        .static-glint {
+          opacity: 0.22;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Feathered deep Prussian-indigo glass veil over reading column -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#readingVeil)" />
+
+  <!-- Left outer margin starlight rail -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMinYMid meet">
+    <g transform="translate(18, 0)"><use href="#starGlint" fill="#F7E39E" class="st-l1" /></g>
+    <g transform="translate(40, 0) scale(0.85)"><use href="#starGlint" fill="#DCE9FF" class="st-l2" /></g>
+    <g transform="translate(26, 0) scale(0.72)"><use href="#starGlint" fill="#F7E39E" class="st-l3" /></g>
+
+    <circle cx="14" cy="0" r="3.2" fill="url(#dustGold)" class="dm-l1" />
+    <circle cx="44" cy="0" r="2.8" fill="url(#dustCobalt)" class="dm-l2" />
+    <circle cx="30" cy="0" r="2.6" fill="url(#dustGold)" class="dm-l3" />
+    <circle cx="18" cy="0" r="3.0" fill="url(#dustCobalt)" class="dm-l4" />
+    <circle cx="48" cy="0" r="2.4" fill="url(#dustGold)" class="dm-l5" />
+
+    <use href="#starGlint" fill="#F7E39E" transform="translate(20, 240)" class="static-glint" />
+    <use href="#starGlint" fill="#DCE9FF" transform="translate(36, 680) scale(0.8)" class="static-glint" />
+  </svg>
+
+  <!-- Right outer margin starlight rail -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMaxYMid meet">
+    <g transform="translate(46, 0)"><use href="#starGlint" fill="#F7E39E" class="st-r1" /></g>
+    <g transform="translate(24, 0) scale(0.85)"><use href="#starGlint" fill="#DCE9FF" class="st-r2" /></g>
+    <g transform="translate(38, 0) scale(0.72)"><use href="#starGlint" fill="#F7E39E" class="st-r3" /></g>
+
+    <circle cx="48" cy="0" r="3.2" fill="url(#dustGold)" class="dm-r1" />
+    <circle cx="20" cy="0" r="2.8" fill="url(#dustCobalt)" class="dm-r2" />
+    <circle cx="34" cy="0" r="2.6" fill="url(#dustGold)" class="dm-r3" />
+    <circle cx="42" cy="0" r="3.0" fill="url(#dustCobalt)" class="dm-r4" />
+    <circle cx="16" cy="0" r="2.4" fill="url(#dustGold)" class="dm-r5" />
+
+    <use href="#starGlint" fill="#F7E39E" transform="translate(44, 290)" class="static-glint" />
+    <use href="#starGlint" fill="#DCE9FF" transform="translate(26, 730) scale(0.8)" class="static-glint" />
+  </svg>
+</svg>

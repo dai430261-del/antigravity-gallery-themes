@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="readingVeil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#19313E" stop-opacity="0" />
+      <stop offset="6%" stop-color="#19313E" stop-opacity="0.34" />
+      <stop offset="14%" stop-color="#19313E" stop-opacity="0.48" />
+      <stop offset="86%" stop-color="#19313E" stop-opacity="0.48" />
+      <stop offset="94%" stop-color="#19313E" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#19313E" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="sprayPearl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EBF5F4" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#EBF5F4" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#EBF5F4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sprayJade" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9EE0D8" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#6EC7BC" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#6EC7BC" stop-opacity="0" />
+    </radialGradient>
+    <style><![CDATA[
+      @keyframes sprayDriftL {
+        0%   { transform: translate(-8px, 1020px) scale(0.85); opacity: 0; }
+        16%  { opacity: 0.56; }
+        48%  { transform: translate(12px, 520px) scale(1.1); opacity: 0.72; }
+        82%  { transform: translate(4px, 140px) scale(0.9); opacity: 0.42; }
+        100% { transform: translate(14px, -40px) scale(0.8); opacity: 0; }
+      }
+      @keyframes sprayDriftR {
+        0%   { transform: translate(8px, 1020px) scale(0.85); opacity: 0; }
+        16%  { opacity: 0.54; }
+        50%  { transform: translate(-12px, 500px) scale(1.1); opacity: 0.70; }
+        82%  { transform: translate(-4px, 130px) scale(0.9); opacity: 0.40; }
+        100% { transform: translate(-14px, -40px) scale(0.8); opacity: 0; }
+      }
+      @keyframes mistOrb {
+        0%   { transform: translate(0px, -30px) scale(0.9); opacity: 0; }
+        18%  { opacity: 0.44; }
+        52%  { transform: translate(7px, 500px) scale(1.16); opacity: 0.62; }
+        84%  { opacity: 0.34; }
+        100% { transform: translate(-5px, 1030px) scale(0.9); opacity: 0; }
+      }
+      .sp-l1 { animation: sprayDriftL 20s linear -3s infinite; }
+      .sp-l2 { animation: sprayDriftL 28s linear -14s infinite; }
+      .sp-l3 { animation: mistOrb 32s linear -9s infinite; }
+      .sp-l4 { animation: sprayDriftL 24s linear -19s infinite; }
+      .sp-l5 { animation: mistOrb 26s linear -5s infinite; }
+      .sp-l6 { animation: sprayDriftL 34s linear -27s infinite; }
+
+      .sp-r1 { animation: sprayDriftR 22s linear -5s infinite; }
+      .sp-r2 { animation: sprayDriftR 30s linear -16s infinite; }
+      .sp-r3 { animation: mistOrb 34s linear -11s infinite; }
+      .sp-r4 { animation: sprayDriftR 25s linear -21s infinite; }
+      .sp-r5 { animation: mistOrb 27s linear -7s infinite; }
+      .sp-r6 { animation: sprayDriftR 19s linear -13s infinite; }
+
+      .static-spray { opacity: 0; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .sp-l1, .sp-l2, .sp-l3, .sp-l4, .sp-l5, .sp-l6,
+        .sp-r1, .sp-r2, .sp-r3, .sp-r4, .sp-r5, .sp-r6 {
+          animation: none !important;
+          opacity: 0 !important;
+        }
+        .static-spray {
+          opacity: 0.22;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Feathered maritime teal-indigo glass veil -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#readingVeil)" />
+
+  <!-- Left outer margin sea-spray rail -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMinYMid meet">
+    <circle cx="18" cy="0" r="2.8" fill="url(#sprayPearl)" class="sp-l1" />
+    <circle cx="38" cy="0" r="3.4" fill="url(#sprayJade)" class="sp-l2" />
+    <circle cx="24" cy="0" r="4.8" fill="url(#sprayPearl)" class="sp-l3" />
+    <circle cx="14" cy="0" r="2.4" fill="url(#sprayJade)" class="sp-l4" />
+    <circle cx="44" cy="0" r="4.2" fill="url(#sprayJade)" class="sp-l5" />
+    <circle cx="30" cy="0" r="2.6" fill="url(#sprayPearl)" class="sp-l6" />
+
+    <circle cx="20" cy="280" r="2.6" fill="url(#sprayPearl)" class="static-spray" />
+    <circle cx="36" cy="700" r="3.0" fill="url(#sprayJade)" class="static-spray" />
+  </svg>
+
+  <!-- Right outer margin sea-spray rail -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMaxYMid meet">
+    <circle cx="46" cy="0" r="2.8" fill="url(#sprayPearl)" class="sp-r1" />
+    <circle cx="24" cy="0" r="3.4" fill="url(#sprayJade)" class="sp-r2" />
+    <circle cx="38" cy="0" r="4.8" fill="url(#sprayPearl)" class="sp-r3" />
+    <circle cx="50" cy="0" r="2.4" fill="url(#sprayJade)" class="sp-r4" />
+    <circle cx="18" cy="0" r="4.2" fill="url(#sprayJade)" class="sp-r5" />
+    <circle cx="32" cy="0" r="2.6" fill="url(#sprayPearl)" class="sp-r6" />
+
+    <circle cx="44" cy="310" r="2.6" fill="url(#sprayPearl)" class="static-spray" />
+    <circle cx="28" cy="740" r="3.0" fill="url(#sprayJade)" class="static-spray" />
+  </svg>
+</svg>

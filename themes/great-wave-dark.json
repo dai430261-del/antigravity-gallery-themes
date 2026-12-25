@@ -1,0 +1,62 @@
+{
+  "id": "great-wave-dark",
+  "label": "The Great Wave",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1E3148",
+    "foreground": "#F9F6EE",
+    "primary": "#E8C994",
+    "primaryForeground": "#16263A",
+    "codeForeground": "#EDF3FA",
+    "sidebar": "#243A54",
+    "card": "#233952C4",
+    "homeGlow": "#7AA6D642",
+    "border": "#9CC0E63E",
+    "cardBorder": "#F6EBCE38",
+    "link": "#A2D2FA",
+    "success": "#9CE3C4",
+    "warning": "#F7DBA0",
+    "error": "#FBB3AD",
+    "sidebarStrong": "#192B40",
+    "cardStrong": "#1D3148E0",
+    "borderStrong": "#B4D2F056",
+    "cardBorderStrong": "#FAF0D850"
+  },
+  "syntax": {
+    "comment": "#B4CAE0",
+    "punctuation": "#C0D2E4",
+    "property": "#A4DAF2",
+    "deleted": "#FBB3AD",
+    "inserted": "#9CE3C4",
+    "tag": "#96C8F4",
+    "constant": "#F9BBAE",
+    "number": "#F5C2A2",
+    "string": "#F6DBA2",
+    "attrName": "#A8E6CE",
+    "builtin": "#9ADBF0",
+    "operator": "#BAD2EA",
+    "variable": "#F5F3EC",
+    "attrValue": "#F6DBA2",
+    "keyword": "#9CCEF7",
+    "function": "#9EE4C8",
+    "className": "#FCE9BE",
+    "regex": "#ECC4A4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/great-wave/home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/great-wave/chat.webp",
+      "rendering": "auto",
+      "opacity": 0.62
+    },
+    "chatColumn": {
+      "src": "assets/great-wave/chat-foam.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

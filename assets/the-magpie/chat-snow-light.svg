@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="readingVeil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6F4EE" stop-opacity="0" />
+      <stop offset="6%" stop-color="#F6F4EE" stop-opacity="0.36" />
+      <stop offset="14%" stop-color="#F6F4EE" stop-opacity="0.50" />
+      <stop offset="86%" stop-color="#F6F4EE" stop-opacity="0.50" />
+      <stop offset="94%" stop-color="#F6F4EE" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#F6F4EE" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="frostSlate" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6F8EB8" stop-opacity="0.86" />
+      <stop offset="55%" stop-color="#6F8EB8" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#6F8EB8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="warmGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#CFA666" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#CFA666" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#CFA666" stop-opacity="0" />
+    </radialGradient>
+    <g id="frostCrystal">
+      <path d="M 0,-4.5 L 0.9,-1.2 L 4.0,-2.3 L 1.6,0 L 4.0,2.3 L 0.9,1.2 L 0,4.5 L -0.9,1.2 L -4.0,2.3 L -1.6,0 L -4.0,-2.3 L -0.9,-1.2 Z" />
+    </g>
+    <style><![CDATA[
+      @keyframes snowL {
+        0%   { transform: translate(0px, -40px) rotate(0deg); opacity: 0; }
+        14%  { opacity: 0.48; }
+        48%  { transform: translate(8px, 470px) rotate(45deg); opacity: 0.58; }
+        82%  { transform: translate(-6px, 820px) rotate(90deg); opacity: 0.36; }
+        100% { transform: translate(4px, 1040px) rotate(120deg); opacity: 0; }
+      }
+      @keyframes snowR {
+        0%   { transform: translate(0px, -40px) rotate(0deg); opacity: 0; }
+        14%  { opacity: 0.46; }
+        48%  { transform: translate(-8px, 480px) rotate(-45deg); opacity: 0.56; }
+        82%  { transform: translate(6px, 830px) rotate(-90deg); opacity: 0.34; }
+        100% { transform: translate(-4px, 1040px) rotate(-120deg); opacity: 0; }
+      }
+      .mg-l1 { animation: snowL 24s linear -3s infinite; }
+      .mg-l2 { animation: snowL 31s linear -14s infinite; }
+      .mg-l3 { animation: snowL 27s linear -20s infinite; }
+      .mg-l4 { animation: snowL 35s linear -9s infinite; }
+      .mg-l5 { animation: snowL 22s linear -17s infinite; }
+
+      .mg-r1 { animation: snowR 25s linear -5s infinite; }
+      .mg-r2 { animation: snowR 32s linear -16s infinite; }
+      .mg-r3 { animation: snowR 28s linear -22s infinite; }
+      .mg-r4 { animation: snowR 36s linear -11s infinite; }
+      .mg-r5 { animation: snowR 23s linear -19s infinite; }
+
+      .static-frost { opacity: 0; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .mg-l1, .mg-l2, .mg-l3, .mg-l4, .mg-l5,
+        .mg-r1, .mg-r2, .mg-r3, .mg-r4, .mg-r5 {
+          animation: none !important;
+          opacity: 0 !important;
+        }
+        .static-frost { opacity: 0.22; }
+      }
+    ]]></style>
+  </defs>
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#readingVeil)" />
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMinYMid meet">
+    <circle cx="18" cy="0" r="3.2" fill="url(#frostSlate)" class="mg-l1" />
+    <g transform="translate(38, 0) scale(0.9)"><use href="#frostCrystal" fill="#6F8EB8" class="mg-l2" /></g>
+    <circle cx="24" cy="0" r="2.8" fill="url(#warmGold)" class="mg-l3" />
+    <g transform="translate(14, 0) scale(0.78)"><use href="#frostCrystal" fill="#CFA666" class="mg-l4" /></g>
+    <circle cx="44" cy="0" r="3.4" fill="url(#frostSlate)" class="mg-l5" />
+    <circle cx="20" cy="260" r="2.6" fill="url(#frostSlate)" class="static-frost" />
+    <use href="#frostCrystal" fill="#CFA666" transform="translate(36, 680) scale(0.85)" class="static-frost" />
+  </svg>
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMaxYMid meet">
+    <circle cx="46" cy="0" r="3.2" fill="url(#frostSlate)" class="mg-r1" />
+    <g transform="translate(24, 0) scale(0.9)"><use href="#frostCrystal" fill="#6F8EB8" class="mg-r2" /></g>
+    <circle cx="38" cy="0" r="2.8" fill="url(#warmGold)" class="mg-r3" />
+    <g transform="translate(50, 0) scale(0.78)"><use href="#frostCrystal" fill="#CFA666" class="mg-r4" /></g>
+    <circle cx="18" cy="0" r="3.4" fill="url(#frostSlate)" class="mg-r5" />
+    <circle cx="44" cy="300" r="2.6" fill="url(#frostSlate)" class="static-frost" />
+    <use href="#frostCrystal" fill="#CFA666" transform="translate(26, 720) scale(0.85)" class="static-frost" />
+  </svg>
+</svg>

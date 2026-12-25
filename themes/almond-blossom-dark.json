@@ -1,0 +1,62 @@
+{
+  "id": "almond-blossom-dark",
+  "label": "Almond Blossom",
+  "mode": "dark",
+  "seeds": {
+    "background": "#14282E",
+    "foreground": "#F5F9F5",
+    "primary": "#84CBC5",
+    "primaryForeground": "#0C1D22",
+    "codeForeground": "#E6F2EC",
+    "sidebar": "#162F36",
+    "card": "#162F36B8",
+    "homeGlow": "#69B6B03D",
+    "border": "#9BD9D334",
+    "cardBorder": "#EDF5F230",
+    "link": "#A0E2DC",
+    "success": "#A5DAB0",
+    "warning": "#F2D39B",
+    "error": "#F4B1AD",
+    "sidebarStrong": "#0F2228",
+    "cardStrong": "#12272DE0",
+    "borderStrong": "#A6E2DC52",
+    "cardBorderStrong": "#EDF5F248"
+  },
+  "syntax": {
+    "comment": "#B0CED1",
+    "punctuation": "#B4CCCD",
+    "property": "#96D2CC",
+    "deleted": "#F4B1AD",
+    "inserted": "#A5DAB0",
+    "tag": "#7AC0BA",
+    "constant": "#E7B0B5",
+    "number": "#E5A9B0",
+    "string": "#E4C88E",
+    "attrName": "#A7CCA5",
+    "builtin": "#8ECBD6",
+    "operator": "#A9C7C5",
+    "variable": "#E2EBE6",
+    "attrValue": "#E4C88E",
+    "keyword": "#78C2BC",
+    "function": "#A8CFA4",
+    "className": "#EBD5A3",
+    "regex": "#D9B08C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/almond-blossom/home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/almond-blossom/chat.webp",
+      "rendering": "auto",
+      "opacity": 0.62
+    },
+    "chatColumn": {
+      "src": "assets/almond-blossom/chat-petals.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

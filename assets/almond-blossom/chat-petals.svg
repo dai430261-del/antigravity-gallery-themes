@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="petalIvory" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3EFE3" />
+      <stop offset="65%" stop-color="#EFE6DC" />
+      <stop offset="100%" stop-color="#E8D8D2" />
+    </linearGradient>
+    <linearGradient id="petalBlush" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#F5EFE8" />
+      <stop offset="100%" stop-color="#E4CFC8" />
+    </linearGradient>
+    <radialGradient id="moteGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5E6B8" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#E5C287" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#E5C287" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="moteCeladon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9ECE7" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#7AC0BA" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#7AC0BA" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="readingVeil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#12282F" stop-opacity="0" />
+      <stop offset="6%" stop-color="#12282F" stop-opacity="0.36" />
+      <stop offset="14%" stop-color="#12282F" stop-opacity="0.50" />
+      <stop offset="86%" stop-color="#12282F" stop-opacity="0.50" />
+      <stop offset="94%" stop-color="#12282F" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#12282F" stop-opacity="0" />
+    </linearGradient>
+    <g id="petalShapeA">
+      <path d="M 0,-7.5 C 4.2,-5.5 5.4,1.2 2.2,6.2 C 0.8,8.0 -1.2,8.0 -2.5,6.0 C -5.5,1.4 -4.0,-5.4 0,-7.5 Z" />
+    </g>
+    <g id="petalShapeB">
+      <path d="M 0,-6.5 C 3.8,-4.0 4.8,2.2 1.8,5.8 C 0.4,7.2 -1.4,6.9 -2.3,5.2 C -4.6,1.2 -3.4,-4.4 0,-6.5 Z" />
+    </g>
+    <style><![CDATA[
+      @keyframes driftLeftA {
+        0%   { transform: translate(0px, -60px) rotate(-14deg); opacity: 0; }
+        12%  { opacity: 0.48; }
+        35%  { transform: translate(11px, 310px) rotate(12deg); opacity: 0.56; }
+        68%  { transform: translate(-7px, 690px) rotate(-18deg); opacity: 0.44; }
+        88%  { opacity: 0.30; }
+        100% { transform: translate(5px, 1060px) rotate(8deg); opacity: 0; }
+      }
+      @keyframes driftLeftB {
+        0%   { transform: translate(0px, -50px) rotate(18deg); opacity: 0; }
+        14%  { opacity: 0.42; }
+        42%  { transform: translate(-9px, 390px) rotate(-10deg); opacity: 0.50; }
+        74%  { transform: translate(12px, 740px) rotate(22deg); opacity: 0.38; }
+        90%  { opacity: 0.22; }
+        100% { transform: translate(-4px, 1050px) rotate(-6deg); opacity: 0; }
+      }
+      @keyframes driftRightA {
+        0%   { transform: translate(0px, -60px) rotate(15deg); opacity: 0; }
+        12%  { opacity: 0.46; }
+        38%  { transform: translate(-11px, 340px) rotate(-14deg); opacity: 0.54; }
+        70%  { transform: translate(8px, 710px) rotate(19deg); opacity: 0.42; }
+        88%  { opacity: 0.28; }
+        100% { transform: translate(-5px, 1060px) rotate(-9deg); opacity: 0; }
+      }
+      @keyframes driftRightB {
+        0%   { transform: translate(0px, -50px) rotate(-16deg); opacity: 0; }
+        15%  { opacity: 0.40; }
+        44%  { transform: translate(10px, 410px) rotate(12deg); opacity: 0.48; }
+        76%  { transform: translate(-10px, 760px) rotate(-20deg); opacity: 0.36; }
+        90%  { opacity: 0.20; }
+        100% { transform: translate(4px, 1050px) rotate(7deg); opacity: 0; }
+      }
+      @keyframes moteFloat {
+        0%   { transform: translate(0px, -30px) scale(0.9); opacity: 0; }
+        18%  { opacity: 0.45; }
+        50%  { transform: translate(6px, 500px) scale(1.12); opacity: 0.65; }
+        82%  { opacity: 0.38; }
+        100% { transform: translate(-4px, 1030px) scale(0.92); opacity: 0; }
+      }
+      .p-la-1 { animation: driftLeftA 29s linear -4s infinite; }
+      .p-la-2 { animation: driftLeftB 35s linear -19s infinite; }
+      .p-la-3 { animation: driftLeftA 26s linear -12s infinite; }
+      .p-la-4 { animation: driftLeftB 38s linear -28s infinite; }
+
+      .p-ra-1 { animation: driftRightA 31s linear -7s infinite; }
+      .p-ra-2 { animation: driftRightB 36s linear -22s infinite; }
+      .p-ra-3 { animation: driftRightA 25s linear -15s infinite; }
+      .p-ra-4 { animation: driftRightB 34s linear -29s infinite; }
+
+      .mote-1 { animation: moteFloat 19s linear -3s infinite; }
+      .mote-2 { animation: moteFloat 23s linear -11s infinite; }
+      .mote-3 { animation: moteFloat 17s linear -7s infinite; }
+      .mote-4 { animation: moteFloat 25s linear -16s infinite; }
+
+      .static-fallback { opacity: 0; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .p-la-1, .p-la-2, .p-la-3, .p-la-4,
+        .p-ra-1, .p-ra-2, .p-ra-3, .p-ra-4,
+        .mote-1, .mote-2, .mote-3, .mote-4 {
+          animation: none !important;
+          opacity: 0 !important;
+        }
+        .static-fallback {
+          opacity: 0.18;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Translucent feathered dark-glass veil over the reading column so text stays crisp over the vibrant painting -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#readingVeil)" />
+
+  <!-- Left outer margin rail -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 60 1000" preserveAspectRatio="xMinYMid meet">
+    <g transform="translate(18, 0)">
+      <use href="#petalShapeA" fill="url(#petalIvory)" class="p-la-1" />
+    </g>
+    <g transform="translate(34, 0) scale(0.86)">
+      <use href="#petalShapeB" fill="url(#petalBlush)" class="p-la-2" />
+    </g>
+    <g transform="translate(12, 0) scale(0.78)">
+      <use href="#petalShapeB" fill="url(#petalIvory)" class="p-la-3" />
+    </g>
+    <g transform="translate(27, 0) scale(0.92)">
+      <use href="#petalShapeA" fill="url(#petalBlush)" class="p-la-4" />
+    </g>
+
+    <circle cx="14" cy="0" r="3.4" fill="url(#moteGold)" class="mote-1" />
+    <circle cx="38" cy="0" r="2.8" fill="url(#moteCeladon)" class="mote-2" />
+    <circle cx="24" cy="0" r="3.0" fill="url(#moteGold)" class="mote-3" />
+    <circle cx="44" cy="0" r="2.6" fill="url(#moteCeladon)" class="mote-4" />
+
+    <!-- Reduced motion static whispers -->
+    <use href="#petalShapeA" fill="url(#petalIvory)" transform="translate(20, 220) rotate(22)" class="static-fallback" />
+    <use href="#petalShapeB" fill="url(#petalBlush)" transform="translate(30, 680) rotate(-18) scale(0.85)" class="static-fallback" />
+  </svg>
+
+  <!-- Right outer margin rail -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 60 1000" preserveAspectRatio="xMaxYMid meet">
+    <g transform="translate(40, 0)">
+      <use href="#petalShapeA" fill="url(#petalIvory)" class="p-ra-1" />
+    </g>
+    <g transform="translate(24, 0) scale(0.84)">
+      <use href="#petalShapeB" fill="url(#petalBlush)" class="p-ra-2" />
+    </g>
+    <g transform="translate(48, 0) scale(0.76)">
+      <use href="#petalShapeB" fill="url(#petalIvory)" class="p-ra-3" />
+    </g>
+    <g transform="translate(32, 0) scale(0.90)">
+      <use href="#petalShapeA" fill="url(#petalBlush)" class="p-ra-4" />
+    </g>
+
+    <circle cx="44" cy="0" r="3.2" fill="url(#moteGold)" class="mote-2" />
+    <circle cx="20" cy="0" r="2.8" fill="url(#moteCeladon)" class="mote-1" />
+    <circle cx="34" cy="0" r="3.0" fill="url(#moteGold)" class="mote-4" />
+    <circle cx="16" cy="0" r="2.6" fill="url(#moteCeladon)" class="mote-3" />
+
+    <!-- Reduced motion static whispers -->
+    <use href="#petalShapeA" fill="url(#petalIvory)" transform="translate(38, 310) rotate(-24)" class="static-fallback" />
+    <use href="#petalShapeB" fill="url(#petalBlush)" transform="translate(26, 760) rotate(16) scale(0.85)" class="static-fallback" />
+  </svg>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="readingVeil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#33281A" stop-opacity="0" />
+      <stop offset="6%" stop-color="#33281A" stop-opacity="0.34" />
+      <stop offset="14%" stop-color="#33281A" stop-opacity="0.48" />
+      <stop offset="86%" stop-color="#33281A" stop-opacity="0.48" />
+      <stop offset="94%" stop-color="#33281A" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#33281A" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="dawnGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FBD79C" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#F2B974" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#F2B974" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="seafoamJade" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9EE8D8" stop-opacity="0.90" />
+      <stop offset="55%" stop-color="#6AC9B8" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#6AC9B8" stop-opacity="0" />
+    </radialGradient>
+    <style><![CDATA[
+      @keyframes waveSprayL {
+        0%   { transform: translate(-6px, 1020px) scale(0.85); opacity: 0; }
+        16%  { opacity: 0.56; }
+        50%  { transform: translate(11px, 500px) scale(1.12); opacity: 0.72; }
+        84%  { transform: translate(3px, 130px) scale(0.90); opacity: 0.40; }
+        100% { transform: translate(12px, -40px) scale(0.80); opacity: 0; }
+      }
+      @keyframes waveSprayR {
+        0%   { transform: translate(6px, 1020px) scale(0.85); opacity: 0; }
+        16%  { opacity: 0.54; }
+        50%  { transform: translate(-11px, 510px) scale(1.12); opacity: 0.70; }
+        84%  { transform: translate(-3px, 140px) scale(0.90); opacity: 0.38; }
+        100% { transform: translate(-12px, -40px) scale(0.80); opacity: 0; }
+      }
+      @keyframes dawnMote {
+        0%   { transform: translate(0px, -30px) scale(0.90); opacity: 0; }
+        18%  { opacity: 0.48; }
+        52%  { transform: translate(6px, 510px) scale(1.15); opacity: 0.66; }
+        84%  { opacity: 0.36; }
+        100% { transform: translate(-5px, 1030px) scale(0.88); opacity: 0; }
+      }
+      .nw-l1 { animation: waveSprayL 21s linear -3s infinite; }
+      .nw-l2 { animation: dawnMote 28s linear -12s infinite; }
+      .nw-l3 { animation: waveSprayL 25s linear -19s infinite; }
+      .nw-l4 { animation: dawnMote 34s linear -7s infinite; }
+      .nw-l5 { animation: waveSprayL 30s linear -25s infinite; }
+
+      .nw-r1 { animation: waveSprayR 22s linear -5s infinite; }
+      .nw-r2 { animation: dawnMote 29s linear -14s infinite; }
+      .nw-r3 { animation: waveSprayR 26s linear -21s infinite; }
+      .nw-r4 { animation: dawnMote 35s linear -9s infinite; }
+      .nw-r5 { animation: waveSprayR 31s linear -27s infinite; }
+
+      .static-mote { opacity: 0; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .nw-l1, .nw-l2, .nw-l3, .nw-l4, .nw-l5,
+        .nw-r1, .nw-r2, .nw-r3, .nw-r4, .nw-r5 {
+          animation: none !important;
+          opacity: 0 !important;
+        }
+        .static-mote { opacity: 0.22; }
+      }
+    ]]></style>
+  </defs>
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#readingVeil)" />
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMinYMid meet">
+    <circle cx="18" cy="0" r="3.0" fill="url(#seafoamJade)" class="nw-l1" />
+    <circle cx="38" cy="0" r="3.2" fill="url(#dawnGold)" class="nw-l2" />
+    <circle cx="24" cy="0" r="3.8" fill="url(#seafoamJade)" class="nw-l3" />
+    <circle cx="14" cy="0" r="2.6" fill="url(#dawnGold)" class="nw-l4" />
+    <circle cx="44" cy="0" r="3.2" fill="url(#seafoamJade)" class="nw-l5" />
+    <circle cx="20" cy="280" r="2.8" fill="url(#dawnGold)" class="static-mote" />
+    <circle cx="36" cy="700" r="3.0" fill="url(#seafoamJade)" class="static-mote" />
+  </svg>
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 64 1000" preserveAspectRatio="xMaxYMid meet">
+    <circle cx="46" cy="0" r="3.0" fill="url(#seafoamJade)" class="nw-r1" />
+    <circle cx="24" cy="0" r="3.2" fill="url(#dawnGold)" class="nw-r2" />
+    <circle cx="38" cy="0" r="3.8" fill="url(#seafoamJade)" class="nw-r3" />
+    <circle cx="50" cy="0" r="2.6" fill="url(#dawnGold)" class="nw-r4" />
+    <circle cx="18" cy="0" r="3.2" fill="url(#seafoamJade)" class="nw-r5" />
+    <circle cx="44" cy="310" r="2.8" fill="url(#dawnGold)" class="static-mote" />
+    <circle cx="26" cy="730" r="3.0" fill="url(#seafoamJade)" class="static-mote" />
+  </svg>
+</svg>

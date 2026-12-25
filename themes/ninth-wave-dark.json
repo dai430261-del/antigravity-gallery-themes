@@ -1,0 +1,62 @@
+{
+  "id": "ninth-wave-dark",
+  "label": "The Ninth Wave",
+  "mode": "dark",
+  "seeds": {
+    "background": "#362B1D",
+    "foreground": "#FEFBF4",
+    "primary": "#F5C77A",
+    "primaryForeground": "#261C10",
+    "codeForeground": "#FAF4E6",
+    "sidebar": "#443522",
+    "card": "#443522BA",
+    "homeGlow": "#F5C77A48",
+    "border": "#E8C68E42",
+    "cardBorder": "#FDF0D43C",
+    "link": "#B4F0E4",
+    "success": "#AEF0CA",
+    "warning": "#FFE69E",
+    "error": "#FFC4BA",
+    "sidebarStrong": "#382B1B",
+    "cardStrong": "#392C1CE0",
+    "borderStrong": "#F2D49F5C",
+    "cardBorderStrong": "#FFF4DD54"
+  },
+  "syntax": {
+    "comment": "#DECDB6",
+    "punctuation": "#E5D7C3",
+    "property": "#B4EFE4",
+    "deleted": "#FFC4BA",
+    "inserted": "#AEF0CA",
+    "tag": "#A8E8DC",
+    "constant": "#FFD0C4",
+    "number": "#FFC7B8",
+    "string": "#FFE69E",
+    "attrName": "#B8F2D2",
+    "builtin": "#B2E8F8",
+    "operator": "#E3D6C0",
+    "variable": "#FCF8EF",
+    "attrValue": "#FFE69E",
+    "keyword": "#AEECE0",
+    "function": "#B4F0CC",
+    "className": "#FFF0BE",
+    "regex": "#F7D3B5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ninth-wave/home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ninth-wave/chat.webp",
+      "rendering": "auto",
+      "opacity": 0.64
+    },
+    "chatColumn": {
+      "src": "assets/ninth-wave/chat-wave.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="frameGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D39B" />
+      <stop offset="50%" stop-color="#D4AF72" />
+      <stop offset="100%" stop-color="#A6824B" />
+    </linearGradient>
+    <linearGradient id="canvasTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#295963" />
+      <stop offset="55%" stop-color="#193A43" />
+      <stop offset="100%" stop-color="#10252C" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="68%" cy="32%" r="54%">
+      <stop offset="0%" stop-color="#F5E6B8" stop-opacity="0.45" />
+      <stop offset="65%" stop-color="#84CBC5" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#14282E" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Outer museum frame with ~10% margin -->
+  <rect x="14" y="14" width="100" height="100" rx="18" fill="#12262C" stroke="url(#frameGold)" stroke-width="3.5" />
+  <rect x="21" y="21" width="86" height="86" rx="12" fill="url(#canvasTeal)" stroke="#84CBC5" stroke-width="1.2" stroke-opacity="0.45" />
+  <rect x="21" y="21" width="86" height="86" rx="12" fill="url(#sunGlow)" />
+
+  <!-- Gallery arch / layered canvas motif -->
+  <path d="M 32 96 L 32 58 A 32 32 0 0 1 96 58 L 96 96 Z" fill="#142B32" fill-opacity="0.72" stroke="#EDF5F2" stroke-width="1" stroke-opacity="0.24" />
+
+  <!-- Stylized celadon branch & blossom accent -->
+  <path d="M 33 82 Q 55 72 68 58 T 93 43" fill="none" stroke="#84CBC5" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.88" />
+  <g transform="translate(65, 58)">
+    <g transform="rotate(0)"><path d="M 0,-2 C 4.5,-5.5 6,-12 0,-14.5 C -6,-12 -4.5,-5.5 0,-2 Z" fill="#F5F9F5" /></g>
+    <g transform="rotate(72)"><path d="M 0,-2 C 4.5,-5.5 6,-12 0,-14.5 C -6,-12 -4.5,-5.5 0,-2 Z" fill="#F5F9F5" /></g>
+    <g transform="rotate(144)"><path d="M 0,-2 C 4.5,-5.5 6,-12 0,-14.5 C -6,-12 -4.5,-5.5 0,-2 Z" fill="#F5F9F5" /></g>
+    <g transform="rotate(216)"><path d="M 0,-2 C 4.5,-5.5 6,-12 0,-14.5 C -6,-12 -4.5,-5.5 0,-2 Z" fill="#F5F9F5" /></g>
+    <g transform="rotate(288)"><path d="M 0,-2 C 4.5,-5.5 6,-12 0,-14.5 C -6,-12 -4.5,-5.5 0,-2 Z" fill="#F5F9F5" /></g>
+    <circle cx="0" cy="0" r="3" fill="#F2D39B" />
+  </g>
+  <!-- Floating pollen / petal accents -->
+  <circle cx="44" cy="44" r="2.2" fill="#F2D39B" opacity="0.85" />
+  <circle cx="84" cy="76" r="1.8" fill="#A0E2DC" opacity="0.78" />
+</svg>
