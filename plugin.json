@@ -2,7 +2,7 @@
   "name": "gallery-themes",
   "displayName": "Gallery Themes",
   "description": "Curated museum-gallery animated UI themes for Antigravity (Van Gogh, Monet, Aivazovsky, Hokusai) with hue-matched sidebars, animated WebP wallpapers, and WCAG AA frosted reading veils.",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "logo": "assets/logo.svg",
   "repository": "https://github.com/dai430261-del/antigravity-gallery-themes"
 }

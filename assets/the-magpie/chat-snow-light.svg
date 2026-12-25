@@ -2,10 +2,10 @@
   <defs>
     <linearGradient id="readingVeil" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F6F4EE" stop-opacity="0" />
-      <stop offset="6%" stop-color="#F6F4EE" stop-opacity="0.36" />
-      <stop offset="14%" stop-color="#F6F4EE" stop-opacity="0.50" />
-      <stop offset="86%" stop-color="#F6F4EE" stop-opacity="0.50" />
-      <stop offset="94%" stop-color="#F6F4EE" stop-opacity="0.36" />
+      <stop offset="10%" stop-color="#F6F4EE" stop-opacity="0.14" />
+      <stop offset="22%" stop-color="#F6F4EE" stop-opacity="0.24" />
+      <stop offset="78%" stop-color="#F6F4EE" stop-opacity="0.24" />
+      <stop offset="90%" stop-color="#F6F4EE" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#F6F4EE" stop-opacity="0" />
     </linearGradient>
     <radialGradient id="frostSlate" cx="50%" cy="50%" r="50%">
